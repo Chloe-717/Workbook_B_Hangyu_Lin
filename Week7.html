@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>THE ARCHIVE / WEEK 7</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0046fa",
+              "tertiary": "#af3200",
+              "tertiary-container": "#fc4c00",
+              "on-tertiary-container": "#0e0100",
+              "surface": "#f9f9f9",
+              "on-surface": "#2d3435",
+              "on-surface-variant": "#5a6061",
+              "surface-container-low": "#f2f4f4",
+              "surface-container-highest": "#dde4e5",
+              "outline": "#757c7d",
+              "outline-variant": "#adb3b4",
+              "primary-container": "#dde1ff",
+              "on-primary-container": "#003cdb"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+      .specimen-tag {
+        padding: 2px 8px;
+        font-family: 'Space Grotesk';
+        font-size: 10px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<nav class="fixed top-0 w-full z-50 border-0 bg-white/70 dark:bg-neutral-900/70 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-6 md:px-12 py-6 max-w-[1440px] mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-neutral-900 dark:text-white font-headline uppercase shrink-0">WORKBOOK</div>
+<div class="hidden lg:flex items-center gap-6 font-headline uppercase tracking-tighter text-[10px] flex-wrap justify-end">
+<a class="hover:text-[#0046fa] transition-colors" href="index.html">Home</a>
+<a class="hover:text-[#0046fa] transition-colors" href="Week1.html">Week 1</a>
+<a class="hover:text-[#0046fa] transition-colors" href="Week2.html">Week 2</a>
+<a class="hover:text-[#0046fa] transition-colors" href="Week3.html">Week 3</a>
+<a class="hover:text-[#0046fa] transition-colors" href="Week6.html">Week 6</a>
+<a class="text-[#0046fa]" href="#">Week 7</a>
+<a class="hover:text-[#0046fa] transition-colors" href="Week8.html">Week 8</a>
+<a class="hover:text-[#0046fa] transition-colors" href="Week9.html">Week 9</a>
+</div>
+<button class="p-2 lg:hidden"><span class="material-symbols-outlined text-[#0046fa]">menu</span></button>
+</div>
+</nav>
+<main class="pt-32 pb-24 max-w-[1440px] mx-auto">
+<header class="mb-16 px-6 md:px-12">
+<div class="flex items-center gap-4 mb-4">
+<span class="specimen-tag bg-tertiary-container text-on-tertiary-container">PHASE_07</span>
+<span class="text-xs font-label uppercase tracking-widest text-outline">Hardware &amp; Circuits</span>
+</div>
+<h1 class="text-4xl md:text-6xl lg:text-7xl font-headline font-bold tracking-tighter text-primary leading-none uppercase">
+                Week 7 &mdash;<br/>Hardware, Basic Circuits, and Arduino Thinking
+            </h1>
+</header>
+<div class="w-full space-y-24">
+<section class="px-6 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<div class="md:col-span-3">
+<h3 class="font-label text-sm font-bold uppercase tracking-[0.2em] text-tertiary sticky top-32">Weekly Overview</h3>
+</div>
+<div class="md:col-span-9">
+<div class="bg-surface-container-low p-10 md:p-16 space-y-6">
+<p class="text-xl md:text-2xl font-body leading-relaxed max-w-4xl">Week 7 focused on becoming more familiar with hardware components and basic circuit thinking in physical computing. According to the class schedule, this week included &ldquo;WOT&rsquo;S IN THE BOX?&rdquo; and &ldquo;BLINK BUZZ VROOM&rdquo;, two activities centred on hardware identification, basic circuits, and simple outputs such as light, sound, and movement.</p>
+<p class="text-xl md:text-2xl font-body leading-relaxed max-w-4xl">I understand this week as a step from &ldquo;recognising parts&rdquo; to &ldquo;understanding systems&rdquo;. An LED, a buzzer, or a motor does not mean much when it sits alone on the table. It only starts to become meaningful when it is connected into a circuit and begins to relate to other components. That is when it can respond to a user and become part of an interactive system.</p>
+</div>
+</div>
+</section>
+<section class="space-y-8">
+<div class="px-6 md:px-12">
+<p class="font-label text-xs font-bold uppercase tracking-widest text-primary mb-2">Section 1 &mdash; WOT&rsquo;S IN THE BOX?</p>
+<h4 class="font-headline text-lg font-bold text-on-surface">Turning a Box of Parts into an Understandable System</h4>
+</div>
+<div class="relative w-full overflow-hidden group">
+<img alt="Hardware components inventory" class="w-full h-auto grayscale hover:grayscale-0 transition-all duration-1000 border-y border-outline-variant/20" src="Images/workbook_b/image2.jpeg"/>
+</div>
+<div class="px-6 md:px-12 pt-6 max-w-4xl space-y-4">
+<p class="font-body text-sm md:text-base leading-relaxed text-on-surface-variant">The &ldquo;WOT&rsquo;S IN THE BOX?&rdquo; activity focused on identifying common hardware components used in physical computing, such as wires, LEDs, resistors, motors, buzzers, buttons, and other small parts.</p>
+<p class="font-body text-sm md:text-base leading-relaxed text-on-surface-variant">I think this activity looks basic, but it is actually important. When all the components are mixed together, they can easily look like a box of random objects. Only after I know what they are and what they might do can I begin to understand how they might form an interactive system.</p>
+<p class="font-body text-sm md:text-base leading-relaxed text-on-surface-variant">This also made me realise that learning physical computing does not start with making a complex final piece. It starts with recognising materials, understanding them, and then slowly trying to connect them together.</p>
+</div>
+</section>
+<section class="space-y-8">
+<div class="px-6 md:px-12">
+<p class="font-label text-xs font-bold uppercase tracking-widest text-primary mb-2">Section 2 &mdash; BLINK BUZZ VROOM</p>
+<h4 class="font-headline text-lg font-bold text-on-surface">Light, Sound, and Movement as Outputs</h4>
+</div>
+<div class="px-6 md:px-12 pt-6 max-w-4xl space-y-4">
+<p class="font-body text-sm md:text-base leading-relaxed text-on-surface-variant">The &ldquo;BLINK BUZZ VROOM&rdquo; activity focused on several of the most basic outputs in physical computing: blinking lights, buzzing sounds, and motor movement.</p>
+<p class="font-body text-sm md:text-base leading-relaxed text-on-surface-variant">These outputs look simple, but they are the foundation of many interactive works. An LED can become a signal, a buzzer can become sound feedback, and a motor can create real movement. What interests me is that these outputs do not have fixed meanings on their own. For example, a buzzer could be a warning, game feedback, a joke, a reminder, or even an unpleasant sound experience.</p>
+<p class="font-body text-sm md:text-base leading-relaxed text-on-surface-variant">So I started to understand that physical computing is not finished once something &ldquo;lights up&rdquo; or &ldquo;makes a sound&rdquo;. What matters more is how the designer gives meaning to these responses, and how the audience reads them.</p>
+</div>
+</section>
+<section class="px-6 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-3"><h3 class="font-label text-sm font-bold uppercase tracking-[0.2em] text-tertiary">Week 7 Reflection</h3></div>
+<div class="md:col-span-9 bg-surface-container-low p-10 md:p-16 space-y-6">
+<p class="text-lg md:text-xl font-body leading-relaxed text-on-surface-variant">Week 7 helped me understand physical computing as a system made of relationships. A single component may look ordinary by itself, but once it connects with other parts, a circuit, and a user&rsquo;s action, it can create new meaning.</p>
+<p class="text-lg md:text-xl font-body leading-relaxed text-on-surface-variant">This also made me rethink interaction design. Interaction is not only about whether something technically runs, and it is not simply about making the device more complicated. What really matters is what the user does, how the system responds, and whether that response can be felt and understood by the user.</p>
+</div>
+</section>
+</div>
+</main>
+<footer class="w-full border-0 bg-[#f2f4f4] dark:bg-neutral-800">
+<div class="flex flex-col md:flex-row justify-between items-start px-6 md:px-12 py-16 gap-12 w-full max-w-[1440px] mx-auto">
+<div class="space-y-4">
+<div class="text-xl font-bold text-neutral-900 dark:text-white font-headline uppercase tracking-tighter">THE DIGITAL ARCHIVE</div>
+<p class="font-label text-[10px] uppercase tracking-widest text-neutral-500">&copy; 2024 THE DIGITAL ARCHIVE / WORKBOOK v2</p>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WORKBOOK — Digital Archive v2</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#0046fa",
+                "surface-container-lowest": "#ffffff",
+                "on-primary-container": "#003cdb",
+                "secondary-dim": "#545353",
+                "secondary-fixed-dim": "#d6d4d3",
+                "primary-fixed": "#dde1ff",
+                "surface-variant": "#dde4e5",
+                "on-secondary-fixed": "#403f3f",
+                "surface-tint": "#0046fa",
+                "surface-container-high": "#e4e9ea",
+                "on-secondary-fixed-variant": "#5c5b5b",
+                "on-surface": "#2d3435",
+                "error": "#9f403d",
+                "tertiary-dim": "#9a2b00",
+                "surface-container-highest": "#dde4e5",
+                "inverse-primary": "#6e88ff",
+                "outline": "#757c7d",
+                "secondary-container": "#e5e2e1",
+                "tertiary": "#af3200",
+                "primary-fixed-dim": "#cbd2ff",
+                "on-secondary": "#fbf8f8",
+                "surface-dim": "#d4dbdd",
+                "on-tertiary-fixed": "#000000",
+                "inverse-on-surface": "#9c9d9d",
+                "error-dim": "#4e0309",
+                "primary-dim": "#003cdd",
+                "surface": "#f9f9f9",
+                "on-primary": "#f9f6ff",
+                "on-surface-variant": "#5a6061",
+                "surface-bright": "#f9f9f9",
+                "on-error": "#fff7f6",
+                "background": "#f9f9f9",
+                "outline-variant": "#adb3b4",
+                "on-error-container": "#752121",
+                "on-secondary-container": "#525151",
+                "primary-container": "#dde1ff",
+                "on-primary-fixed-variant": "#0043f3",
+                "inverse-surface": "#0c0f0f",
+                "on-tertiary-fixed-variant": "#2e0700",
+                "on-primary-fixed": "#002eae",
+                "surface-container-low": "#f2f4f4",
+                "tertiary-fixed": "#fc4c00",
+                "error-container": "#fe8983",
+                "tertiary-container": "#fc4c00",
+                "on-background": "#2d3435",
+                "on-tertiary-container": "#0e0100",
+                "tertiary-fixed-dim": "#e64500",
+                "secondary-fixed": "#e5e2e1",
+                "on-tertiary": "#fff7f5",
+                "surface-container": "#ebeeef",
+                "secondary": "#605f5f"
+              },
+              fontFamily: {
+                "headline": ["Space Grotesk"],
+                "body": ["Inter"],
+                "label": ["Space Grotesk"]
+              },
+              borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        .specimen-grid {
+            background-size: 40px 40px;
+            background-image: radial-gradient(circle, #adb3b4 0.5px, transparent 0.5px);
+            background-color: #f9f9f9;
+        }
+        .asymmetric-canvas {
+            padding-left: 5.5rem; /* spacing-24 as per design system */
+            padding-right: 2.75rem; /* spacing-12 as per design system */
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="bg-[#f9f9f9] dark:bg-neutral-900 docked full-width top-0 border-b-0 flex justify-between items-center w-full px-12 py-6 max-w-[1440px] mx-auto sticky z-50">
+<div class="text-xl font-bold tracking-tighter text-neutral-900 dark:text-white font-['Space_Grotesk']">
+        WORKBOOK
+    </div>
+<div class="hidden md:flex items-center gap-12">
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-[#0046fa] dark:text-blue-400 border-b border-[#0046fa] transition-colors duration-200" href="#">Archive</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-500 dark:text-neutral-400 hover:text-[#0046fa] dark:hover:text-blue-400 transition-colors duration-200" href="Week1.html">Week 1</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-500 dark:text-neutral-400 hover:text-[#0046fa] dark:hover:text-blue-400 transition-colors duration-200" href="Week2.html">Week 2</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-500 dark:text-neutral-400 hover:text-[#0046fa] dark:hover:text-blue-400 transition-colors duration-200" href="Week3.html">Week 3</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-500 dark:text-neutral-400 hover:text-[#0046fa] dark:hover:text-blue-400 transition-colors duration-200" href="Week6.html">Week 6</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-500 dark:text-neutral-400 hover:text-[#0046fa] dark:hover:text-blue-400 transition-colors duration-200" href="Week7.html">Week 7</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-500 dark:text-neutral-400 hover:text-[#0046fa] dark:hover:text-blue-400 transition-colors duration-200" href="Week8.html">Week 8</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-500 dark:text-neutral-400 hover:text-[#0046fa] dark:hover:text-blue-400 transition-colors duration-200" href="Week9.html">Week 9</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">grid_view</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">settings</button>
+</div>
+</nav>
+<main class="specimen-grid min-h-screen">
+<!-- Hero Section -->
+<section class="asymmetric-canvas py-24 md:py-32 flex flex-col items-start max-w-[1440px] mx-auto">
+<div class="flex items-center gap-3 mb-8">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 font-label text-[10px] tracking-widest uppercase">System: Active</span>
+<div class="h-[1px] w-12 bg-outline-variant opacity-20"></div>
+<span class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase">Release 2.0</span>
+</div>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tighter text-on-surface mb-8 max-w-4xl leading-tight">
+            A digital archive of web design <span class="text-primary italic">research</span>, experiments, and reflections.
+        </h1>
+<div class="max-w-xl text-on-surface-variant text-lg leading-relaxed mb-16">
+            This workbook documents web design research, AI experiments, and physical computing—from HTML foundations to conductive materials and final project pitches.
+        </div>
+<!-- Bento Grid of CTAs -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
+<!-- Week 1 Block -->
+<a class="group relative bg-surface-container-lowest overflow-hidden border-l-4 border-primary p-10 flex flex-col justify-between aspect-square transition-all duration-300 hover:bg-surface-container-low" href="Week1.html">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label text-xs tracking-[0.2em] text-primary uppercase block mb-4">Module 01</span>
+<h2 class="font-headline text-3xl font-bold tracking-tight">WEEK 1: RESEARCH &amp; EXPLORATION</h2>
+</div>
+<span class="material-symbols-outlined text-primary text-4xl group-hover:translate-x-2 transition-transform">arrow_forward_ios</span>
+</div>
+<div class="mt-auto">
+<p class="text-on-surface-variant max-w-sm mb-8">Investigating visual semiotics, user flows, and the foundational aesthetic of the digital archive.</p>
+<div class="flex gap-4">
+<span class="font-label text-[10px] tracking-widest text-outline uppercase" ></span><br/></span>
+<span class="font-label text-[10px] tracking-widest text-outline uppercase">2 Case Studies</span>
+</div>
+</div>
+<div class="absolute right-[-10%] bottom-[-10%] opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[200px]" data-weight="fill">search</span>
+</div>
+</a>
+<!-- Week 2 Block -->
+<div class="group relative bg-surface-container-low overflow-hidden p-10 flex flex-col justify-between aspect-square transition-all duration-300 hover:bg-surface-container-high">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label text-xs tracking-[0.2em] text-tertiary uppercase block mb-4">Module 02</span>
+<h2 class="font-headline text-3xl font-bold tracking-tight">WEEK 2: PROTOTYPING &amp; COLLABORATION</h2>
+</div>
+</div>
+<div class="mt-auto">
+<div class="h-32 w-full mb-8 relative">
+<img alt="Prototype Visualization" class="w-full h-full object-cover grayscale brightness-90 hover:grayscale-0 transition-all duration-500" data-alt="abstract architectural sketch of a digital interface layout with blueprint lines and geometric shapes on a light grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHNrOlopolcHeBDa_UuYYLuYdnXZy_nKK38rQwMyT8xuPaVJFQLZFBlgjbtE5KKEuZJcpXVXK-T0hvSdE5EGnUhnSb5vOoBiYFTyCeR_4LshPfN1w5KW3DS_eUvPMQ7jR0TUvEAaAWMxHSczpbTBOslf6V6LzavGbLtUDgt9fhTrTG9Wyd9thEk1DRapWwJtpBj8NeY4sUb3WcPeB1EjYSkPJenXM2WuSayUtEoK-CgWLy5dyKt-ZIsRDielv5zJUqUIGG3_MTVM2Q"/>
+</div>
+<p class="text-on-surface-variant mb-6"><br/></p>
+<a class="inline-flex items-center gap-2 font-label text-xs tracking-widest text-on-surface font-bold group-hover:text-primary transition-colors" href="Week2.html">
+                        ENTER ARCHIVE <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Week 3 Block -->
+<a class="group relative bg-surface-container-highest overflow-hidden p-10 flex flex-col justify-between aspect-square transition-all duration-300 hover:bg-surface-variant" href="Week3.html">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label text-xs tracking-[0.2em] text-primary-dim uppercase block mb-4">Module 03</span>
+<h2 class="font-headline text-3xl font-bold tracking-tight">WEEK 3: AI-POWERED DESIGN</h2>
+</div>
+<span class="material-symbols-outlined text-primary-dim text-4xl group-hover:translate-x-2 transition-transform">arrow_forward_ios</span>
+</div>
+<div class="mt-auto">
+<p class="text-on-surface-variant mb-8">Exploring generative UI systems, conversational design orchestration, and the latent space of interface outcomes.</p>
+<div class="flex gap-4">
+<span class="font-label text-[10px] tracking-widest text-outline uppercase">12 Experiments</span>
+<span class="font-label text-[10px] tracking-widest text-outline uppercase">Stitch Workflow</span>
+</div>
+</div>
+<div class="absolute right-[-10%] bottom-[-10%] opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[200px]">terminal</span>
+</div>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 w-full mt-8">
+<a class="group relative bg-surface-container-low overflow-hidden border-l-4 border-tertiary p-8 flex flex-col justify-between min-h-[280px] hover:bg-surface-container-high transition-all" href="Week6.html">
+<span class="font-label text-xs tracking-[0.2em] text-tertiary uppercase block mb-3">Module 06</span>
+<h2 class="font-headline text-2xl font-bold tracking-tight">PHYSICAL COMPUTING</h2>
+<p class="text-on-surface-variant text-sm mt-4">Creator Space, LEDs, and the first fan circuit.</p>
+</a>
+<a class="group relative bg-surface-container-low overflow-hidden p-8 flex flex-col justify-between min-h-[280px] hover:bg-surface-container-high transition-all" href="Week7.html">
+<span class="font-label text-xs tracking-[0.2em] text-primary uppercase block mb-3">Module 07</span>
+<h2 class="font-headline text-2xl font-bold tracking-tight">BLINK BUZZ VROOM</h2>
+<p class="text-on-surface-variant text-sm mt-4">Hardware literacy and basic circuit systems.</p>
+</a>
+<a class="group relative bg-surface-container-highest overflow-hidden p-8 flex flex-col justify-between min-h-[280px] hover:bg-surface-variant transition-all" href="Week8.html">
+<span class="font-label text-xs tracking-[0.2em] text-primary-dim uppercase block mb-3">Module 08</span>
+<h2 class="font-headline text-2xl font-bold tracking-tight">CONDUCTIVE OBJECTS</h2>
+<p class="text-on-surface-variant text-sm mt-4">Potatoes, foil, and playful inputs.</p>
+</a>
+<a class="group relative bg-surface-container-lowest overflow-hidden border-l-4 border-primary p-8 flex flex-col justify-between min-h-[280px] hover:bg-surface-container-low transition-all" href="Week9.html">
+<span class="font-label text-xs tracking-[0.2em] text-primary uppercase block mb-3">Module 09</span>
+<h2 class="font-headline text-2xl font-bold tracking-tight">INTROVERT BLOOM</h2>
+<p class="text-on-surface-variant text-sm mt-4">Final work pitch and interaction concept.</p>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f2f4f4] dark:bg-neutral-950 full-width bottom-0 tonal shift bg-neutral-100 dark:bg-neutral-900 border-t border-neutral-200/20 dark:border-neutral-800/20 flex flex-col md:flex-row justify-between items-center w-full px-12 py-12 max-w-[1440px] mx-auto gap-8">
+<div class="flex flex-col gap-2">
+<div class="font-bold text-neutral-900 dark:text-white font-['Space_Grotesk'] tracking-tighter text-lg uppercase">
+            WORKBOOK
+        </div>
+<div class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest text-neutral-400">
+            © 2024 DIGITAL ARCHIVE / WORKBOOK v2
+        </div>
+<div class="flex flex-col gap-1 mt-1">
+<div class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest text-neutral-400">该网页使用 stitch.withgoogle.com 制作</div>
+<div class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest text-neutral-400"></div>This site was created with stitch.withgoogle.com</div>
+</div>
+</div>
+<div class="flex gap-12">
+<a class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-opacity duration-300" href="#">Documentation</a>
+<a class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-opacity duration-300" href="#">System Status</a>
+<a class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-opacity duration-300" href="#">Privacy</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest text-primary">Archive Sync Complete</span>
+</div>
+</footer>
+</body></html>
